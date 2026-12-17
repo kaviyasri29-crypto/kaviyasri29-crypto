@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**kaviyasri29-crypto/kaviyasri29-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Kaviya Sri! 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst | B.Com CA Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about transforming data into meaningful insights and building creative projects.
+
+- 🎓 B.Com CA Graduate
+- 📊 Interested in Data Analytics and Data Visualization
+- 🌱 Currently learning Python
+- 💡 Exploring Data Analytics and Designing
+- 🚀 Passionate about continuous learning and improving my skills
+
+### 🛠️ Technical Skills
+
+- **Excel:** Advanced Excel
+- **SQL:** MySQL
+- **Power BI:** Data Visualization & Dashboards
+- **Python:** Learning
+
+### 📂 My Projects
+
+- E-Sports Analytics Dashboard
+- Movie & OTT Analytics Dashboard
+- Car Booking Analysis Dashboard
+
+### 🎯 Career Interests
+
+Data Analytics | Business Intelligence | Data Visualization | Creative Designing
+
+### 🤝 Connect With Me
+
+Feel free to explore my repositories and connect with me!
+
+
