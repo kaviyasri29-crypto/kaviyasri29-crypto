@@ -8,7 +8,7 @@ I'm passionate about transforming data into meaningful insights and building cre
 - 🎓 B.Com CA Graduate
 - 📊 Interested in Data Analytics and Data Visualization
 - 🌱 Currently learning Python
-- 💡 Exploring Data Analytics and Designing
+- 💡 Exploring Data Analytics 
 - 🚀 Passionate about continuous learning and improving my skills
 
 ### 🛠️ Technical Skills
@@ -26,7 +26,7 @@ I'm passionate about transforming data into meaningful insights and building cre
 
 ### 🎯 Career Interests
 
-Data Analytics | Business Intelligence | Data Visualization | Creative Designing
+Data Analytics | Business Intelligence | Data Visualization
 
 ### 🤝 Connect With Me
 
